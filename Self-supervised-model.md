@@ -1,0 +1,13 @@
+# Self-supervision for graph data construes
+
+## 1. What is self-supervised learning 
+> Self-supervised learning is a method for training machine with unlabeled data. It is a subset of unsupervised learning where outputs or goals are derived by machines that label, categorize, and analyze information on their own then draw conclusions based on connections and correlations. 
+
+> Self-supervised learning can also be an autonomous form of supervised learning because it does not require human input in the form of data labeling. In contrast to unsupervised learning, self-supervised learning does not focus on clustering and grouping that is commonly associated with unsupervised learning. 
+
+## 2. the advantage of self-supervised learning
+> The concept of self-supervised learning aims to address challenges in supervised learning when it comes to collecting, handling, cleaning, labeling, and analyzing data. Developers who want to create an image classification algorithm, therefore, create supervised learning-capable systems to collect comprehensive data to get a representative sample. Supervised learning requires a lot of labeled data. Getting labeled data with high quality is timing consuming, especially for many complex tasks like object detection. On the other hand, the unlabeled data is readily available in abundance. The motivation behind Self-supervised learning is to learn useful representations of the data from unlabeled pool of data using self-supervision first and then fine-tune the representations with few labels for the supervised downstream task. The downstream task could be as simple as image classification or complex task such as semantic segmentation, object detection, etc.
+In short, self-supervised learning allows AI systems to break down complex tasks into simple ones to arrive at a desired output despite the lack of labeled datasets.
+
+## 3. Why self-supervised learning is important
+> self-supervised learning (SSL) is one of the most promising ways to build such background knowledge and approximate a form of common sense in AI systems.Self-supervised learning enables AI systems to learn from orders of magnitude more data, which is important to recognize and understand patterns of more subtle, less common representations of the world. Self-supervised learning has long had great success in advancing the field of natural language processing (NLP), including the Collobert-Weston 2008 model, Word2Vec, GloVE, fastText, and, more recently, BERT, RoBERTa, XLM-R, and others. Systems pretrained this way yield considerably higher performance than when solely trained in a supervised manner.
